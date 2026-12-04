@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+<form method="get" action="http://portal.clinica-santalucia.test/citas/">
+Solicitudes con "GET /citas/?": 3850
+Solicitudes con "dni=": 3850
+Solicitudes con "motivo_consulta=": 3850
+Solicitudes con "especialidad=Psiquiatria": 334
